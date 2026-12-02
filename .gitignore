@@ -13,3 +13,8 @@ target/
 *.log
 HELP.md
 
+
+# Ferramentas de IA locais
+AGENTS.md
+opencode.json
+.opencode/
